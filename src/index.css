@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', sans-serif;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html:not(.dark) {
+  color-scheme: light;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Clip-path animation can blur text; promote a stable layer + keep metrics */
+.hero-brush {
+  font-family: inherit;
+  font-synthesis: none;
+  font-feature-settings: 'kern' 1;
+  text-rendering: optimizeLegibility;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-brush {
+    animation: none !important;
+    clip-path: none !important;
+    transform: none;
+    backface-visibility: visible;
+  }
+
+  .fuel-marquee-track {
+    animation: none !important;
+  }
+}
