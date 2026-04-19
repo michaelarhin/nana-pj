@@ -80,9 +80,9 @@ export const defaultSiteContent: SiteContent = {
     heading: 'Get in Touch',
     description:
       "Whether you're looking to become a partner, locate a station, or simply have a question — we'd love to hear from you.",
-    phone: '+233 303 123 456',
-    email: 'info@gboil.com.gh',
-    address: 'Heavy Industrial Area, Tema, Greater Accra Region, Ghana',
+    phone: '0302 906 709/ 055 251 6255',
+    email: 'gb-oil@yahoo.com',
+    address: 'Kpone, Tema, Greater Accra, Ghana',
     hoursWeekdays: 'Monday – Friday: 7am – 6pm',
     hoursSaturday: 'Saturday: 8am – 4pm',
     hoursStations: 'Stations: Open 24/7',
@@ -112,6 +112,18 @@ export function loadSiteContent(): SiteContent {
     // Keep previously saved content, but correct the old years value.
     if (parsed.stats?.[1]?.label === 'Years of Service' && parsed.stats[1].value === '15+') {
       parsed.stats[1].value = '10+';
+    }
+
+    if (parsed.contact?.phone === '+233 303 123 456') {
+      parsed.contact.phone = defaultSiteContent.contact.phone;
+    }
+    if (parsed.contact?.email === 'info@gboil.com.gh') {
+      parsed.contact.email = defaultSiteContent.contact.email;
+    }
+    if (
+      parsed.contact?.address === 'Heavy Industrial Area, Tema, Greater Accra Region, Ghana'
+    ) {
+      parsed.contact.address = defaultSiteContent.contact.address;
     }
 
     return parsed;
