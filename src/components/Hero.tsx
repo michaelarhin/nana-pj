@@ -1,15 +1,16 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 import type { SiteContent } from '../content/siteContent';
+import { publicAsset } from '../lib/publicAsset';
 
 const heroSlides = [
-  '/images/gboil-1.png',
-  '/images/gboil-15.png',
-  '/images/gboil-16.png',
-  '/images/gboil-17.png',
-  '/images/gboil-18.png',
-  '/images/gboil-7.png',
-  '/images/gboil-8.png',
+  publicAsset('images/gboil-1.png'),
+  publicAsset('images/gboil-15.png'),
+  publicAsset('images/gboil-16.png'),
+  publicAsset('images/gboil-17.png'),
+  publicAsset('images/gboil-18.png'),
+  publicAsset('images/gboil-7.png'),
+  publicAsset('images/gboil-8.png'),
 ];
 
 type HeroProps = {

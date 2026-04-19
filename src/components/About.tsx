@@ -1,5 +1,6 @@
 import { CheckCircle2 } from 'lucide-react';
 import type { SiteContent } from '../content/siteContent';
+import { publicAsset } from '../lib/publicAsset';
 
 const pillars = [
   'Certified premium-grade petroleum products',
@@ -44,7 +45,7 @@ export default function About({ content }: AboutProps) {
           <div className="relative">
             <div className="rounded-3xl overflow-hidden aspect-[4/5]">
               <img
-                src="/images/gboil-1.png"
+                src={publicAsset('images/gboil-1.png')}
                 alt="GBOIL fuel station"
                 className="w-full h-full object-cover"
               />

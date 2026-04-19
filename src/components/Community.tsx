@@ -1,4 +1,5 @@
 import type { SiteContent } from '../content/siteContent';
+import { publicAsset } from '../lib/publicAsset';
 
 type CommunityProps = {
   content: SiteContent['community'];
@@ -13,28 +14,28 @@ export default function Community({ content }: CommunityProps) {
             <div className="grid grid-cols-2 gap-4">
               <div className="rounded-2xl overflow-hidden aspect-square">
                 <img
-                  src="/images/gboil-15.png"
+                  src={publicAsset('images/gboil-15.png')}
                   alt="Community"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="rounded-2xl overflow-hidden aspect-square mt-8">
                 <img
-                  src="/images/gboil-16.png"
+                  src={publicAsset('images/gboil-16.png')}
                   alt="Community"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="rounded-2xl overflow-hidden aspect-square -mt-8">
                 <img
-                  src="/images/gboil-17.png"
+                  src={publicAsset('images/gboil-17.png')}
                   alt="Community"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="rounded-2xl overflow-hidden aspect-square">
                 <img
-                  src="/images/gboil-18.png"
+                  src={publicAsset('images/gboil-18.png')}
                   alt="Community"
                   className="w-full h-full object-cover"
                 />

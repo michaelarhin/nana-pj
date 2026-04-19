@@ -80,9 +80,9 @@ export const defaultSiteContent: SiteContent = {
     heading: 'Get in Touch',
     description:
       "Whether you're looking to become a partner, locate a station, or simply have a question — we'd love to hear from you.",
-    phone: '+233 24 000 0000',
+    phone: '+233 303 123 456',
     email: 'info@gboil.com.gh',
-    address: 'Tamale, Northern Region, Ghana',
+    address: 'Heavy Industrial Area, Tema, Greater Accra Region, Ghana',
     hoursWeekdays: 'Monday – Friday: 7am – 6pm',
     hoursSaturday: 'Saturday: 8am – 4pm',
     hoursStations: 'Stations: Open 24/7',
@@ -99,7 +99,7 @@ export const defaultSiteContent: SiteContent = {
   },
 };
 
-const STORAGE_KEY = 'gboil-site-content-v1';
+const STORAGE_KEY = 'gboil-site-content-v2';
 
 export function loadSiteContent(): SiteContent {
   try {
@@ -120,6 +120,3 @@ export function loadSiteContent(): SiteContent {
   }
 }
 
-export function saveSiteContent(content: SiteContent) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(content));
-}

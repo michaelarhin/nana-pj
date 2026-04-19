@@ -1,6 +1,7 @@
 import type { LucideIcon } from 'lucide-react';
 import { Facebook, Instagram, Linkedin } from 'lucide-react';
 import type { SiteContent } from '../content/siteContent';
+import { publicAsset } from '../lib/publicAsset';
 
 function XLogo({ size = 15 }: { size?: number }) {
   return (
@@ -38,7 +39,7 @@ export default function Footer({ social }: FooterProps) {
         <div className="grid md:grid-cols-4 gap-12 pb-12 border-b border-white/10">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <img src="/images/logo.png" alt="GBOIL logo" className="w-14 h-14 object-contain" />
+              <img src={publicAsset('images/logo.png')} alt="GBOIL logo" className="w-14 h-14 object-contain" />
               <span className="font-bold text-xl tracking-tight">GBOIL</span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs">

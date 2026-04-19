@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+import { publicAsset } from '../lib/publicAsset';
 import ThemeToggle from './ThemeToggle';
 
 export default function Navbar() {
@@ -31,7 +32,7 @@ export default function Navbar() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <a href="#home" className="flex items-center gap-2">
-          <img src="/images/logo.png" alt="GBOIL logo" className="w-14 h-14 md:w-16 md:h-16 object-contain" />
+          <img src={publicAsset('images/logo.png')} alt="GBOIL logo" className="w-14 h-14 md:w-16 md:h-16 object-contain" />
           <span
             className={`text-xl font-bold tracking-tight transition-colors ${
               scrolled ? 'text-gray-900 dark:text-white' : 'text-white'

@@ -1,29 +1,30 @@
 import { MapPin } from 'lucide-react';
+import { publicAsset } from '../lib/publicAsset';
 
 const stations = [
   {
     name: 'Tema',
     location: 'Greater Accra Region',
     services: ['Petrol', 'Diesel', 'Lubricants'],
-    img: '/images/gboil-6.png',
+    img: 'images/gboil-6.png',
   },
   {
     name: 'Kpone',
     location: 'Greater Accra Region',
     services: ['Petrol', 'Diesel', 'Fleet Cards'],
-    img: '/images/gboil-9.png',
+    img: 'images/gboil-9.png',
   },
   {
     name: 'Bolgatanga',
     location: 'Upper East Region',
     services: ['Petrol', 'Diesel', 'Car Wash'],
-    img: '/images/gboil-10.png',
+    img: 'images/gboil-10.png',
   },
   {
     name: 'Volta',
     location: 'Volta Region',
     services: ['Petrol', 'Diesel', 'Lubricants'],
-    img: '/images/gboil-11.png',
+    img: 'images/gboil-11.png',
   },
 ];
 
@@ -51,7 +52,7 @@ export default function Stations() {
             >
               <div className="h-48 overflow-hidden">
                 <img
-                  src={s.img}
+                  src={publicAsset(s.img)}
                   alt={s.name}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
