@@ -88,10 +88,12 @@ export const defaultSiteContent: SiteContent = {
     hoursStations: 'Stations: Open 24/7',
   },
   social: {
-    facebook: '',
-    x: '',
-    instagram: '',
-    linkedin: '',
+    facebook:
+      'https://www.facebook.com/profile.php?id=61570704603096&mibextid=wwXIfr&mibextid=wwXIfr',
+    x: 'https://x.com/gboilghanaltd?s=21',
+    instagram: 'https://www.instagram.com/gboil.gh?igsh=MTNvYjlxNnp0YnkyYQ==',
+    linkedin:
+      'https://www.linkedin.com/in/gboil-ghana-ltd-2313a5404?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app',
   },
   banner: {
     dieselPrice: 'GHS 14.20/L',
@@ -107,6 +109,11 @@ export function loadSiteContent(): SiteContent {
     if (!raw) return defaultSiteContent;
     const parsed = { ...defaultSiteContent, ...JSON.parse(raw) } as SiteContent;
     parsed.social = { ...defaultSiteContent.social, ...parsed.social };
+    for (const key of ['facebook', 'x', 'instagram', 'linkedin'] as const) {
+      if (!parsed.social[key]?.trim()) {
+        parsed.social[key] = defaultSiteContent.social[key];
+      }
+    }
     parsed.banner = { ...defaultSiteContent.banner, ...parsed.banner };
 
     // Keep previously saved content, but correct the old years value.
