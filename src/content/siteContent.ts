@@ -96,8 +96,8 @@ export const defaultSiteContent: SiteContent = {
       'https://www.linkedin.com/in/gboil-ghana-ltd-2313a5404?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app',
   },
   banner: {
-    dieselPrice: 'GHS 14.20/L',
-    superPrice: 'GHS 14.80/L',
+    dieselPrice: 'GHS 17.70/L',
+    superPrice: 'GHS 13.70/L',
   },
 };
 
